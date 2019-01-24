@@ -6,5 +6,5 @@ Just had the first major team meeting to discuss the concept of our VR/webVR gam
 
 As for team roles, I will be mainly in charge of the graphical and artistic decisions that go into the project, and will be starting the rough environment sketches very soon. I have already started on a rough outline of the basement layout that I had quickly drawn during our meeting.
 
-https://scontent.fykz1-1.fna.fbcdn.net/v/t1.15752-9/s2048x2048/50436393_2123304181082115_3418915957572108288_n.jpg?_nc_cat=103&_nc_ht=scontent.fykz1-1.fna&oh=4610cec038653cfcf9c44f0bc220b015&oe=5CBB106E
+![](https://scontent.fykz1-1.fna.fbcdn.net/v/t1.15752-9/s2048x2048/50436393_2123304181082115_3418915957572108288_n.jpg?_nc_cat=103&_nc_ht=scontent.fykz1-1.fna&oh=4610cec038653cfcf9c44f0bc220b015&oe=5CBB106E)
 
